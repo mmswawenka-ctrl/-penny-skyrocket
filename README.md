@@ -1,1 +1,1 @@
-# -penny-skyrocket
+# penny-skyrocket
